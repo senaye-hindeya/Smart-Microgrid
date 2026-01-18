@@ -1,0 +1,6 @@
+gymnasium==0.29.1
+stable-baselines3[extra]==2.2.1
+shimmy>=0.2.1
+numpy
+pandas
+matplotlib
