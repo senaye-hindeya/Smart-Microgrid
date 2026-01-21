@@ -2,11 +2,11 @@ Commercial Building Energy Management (CBEM) via Reinforcement Learning
 
 This project implements a Deep Reinforcement Learning (DRL) agent designed to minimize operational energy costs for large-scale commercial buildings in Los Angeles. The system optimizes the interaction between the power grid and Battery Energy Storage Systems (BESS) using high-resolution real-world data.
 
-🎯 Project Objective
+ Project Objective
 
 The primary goal is to leverage Peak Shaving and Load Shifting to reduce Demand Charges and Time-of-Use (TOU) costs in the Southern California Edison (SCE) or LADWP service areas.
 
-🏗️ Project Blueprint
+ Project Blueprint
 
 Environment: A custom Gymnasium-based environment simulating building thermodynamics and grid constraints.
 
@@ -14,7 +14,7 @@ Agent: A Deep Q-Network (DQN) agent that learns to predict peak demand windows a
 
 Optimization: Penalization for grid reliance during "On-Peak" hours (4 PM - 9 PM) and rewards for energy arbitrage.
 
-🧪 Methodology
+ Methodology
 
 The project follows a "Sense-Think-Act" loop within a Markov Decision Process (MDP):
 
@@ -40,7 +40,7 @@ Reward Function: * $R = -(Cost_{energy} + Cost_{demand\_penalty} + \lambda \cdot
 
 The agent is incentivized to minimize the negative reward, effectively maximizing savings while respecting physical battery limits.
 
-📂 Datasets & Data Processing
+ Datasets & Data Processing
 
 The simulation is grounded in high-fidelity datasets to ensure real-world applicability:
 
@@ -56,7 +56,7 @@ Feature Engineering: Conversion of timestamps into cyclical temporal features (H
 
 Data Augmentation: Introduction of Gaussian noise (5-10%) during training to simulate sensor inaccuracy and load volatility, ensuring the agent is robust to real-world fluctuations.
 
-📊 Performance Results (LA Commercial Context)
+ Performance Results (LA Commercial Context)
 
 Based on annual simulation using the 8,760-hour processed dataset:
 
@@ -92,7 +92,7 @@ Peak Demand (kW)
 
 18.6% Reduction
 
-🖥️ Dashboard Features
+ Dashboard Features
 
 Energy Flow Visualizer: Real-time monitoring of Grid vs. Battery contribution.
 
@@ -102,7 +102,7 @@ Financial Impact Tracker: Live calculation of "Dollars Saved" vs. the Baseline.
 
 Policy Heatmap: Displays the agent's learned strategy across different times and seasons.
 
-⚙️ Requirements & Installation
+Requirements & Installation
 
 Python 3.9+
 
